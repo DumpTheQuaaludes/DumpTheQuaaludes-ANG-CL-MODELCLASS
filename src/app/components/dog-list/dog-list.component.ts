@@ -28,10 +28,21 @@ export class DogListComponent implements OnInit {
    * to create the new Dog based off the Dog interface. After creating the new Object (let's say it's called newDog),
    * you should call the dogsService.addDog(newDog); method.
    */
-  addDog(){
+  addDog()
+  {
+    const newDog : Dog =
+    {
+      name: this.nameInput,
+      breed: this.breedInput,
+      age: this.ageInput
+    };
+
+    this.dogsService.addDog(newDog);
   }
 
-  ngOnInit(): void {
+  ngOnInit(): void
+  {
+
   }
 
 }
